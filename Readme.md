@@ -11,7 +11,7 @@ The pipeline follows the classical FBP workflow:
 | **1. Forward Projection** | Simulates CT data acquisition by rotating a known sample image and computing line integrals (sum projections) at 301 equidistant angles over 360°, producing a sinogram. The sampling strategy depends on user requirements. |
 | **2. Ramp Filtering** | Applies a Ram-Lak (ramp) filter in Fourier space to each projection in the sinogram, suppressing the blurring inherent in naive backprojection. |
 | **3. Backprojection** | Smears each filtered projection back across the image plane at its corresponding angle and accumulates all contributions to reconstruct the original image. |
-| **4. Unknown Sample Reconstruction** | Reconstructs a real unknown sample from a provided sinogram (`unknown_sinogram_1600.npy`) with 1,600 projections over 180°. |
+| **4. Unknown Sample Reconstruction** | Reconstructs a real unknown sample from a provided sinogram (`unknown_sinogram_1600.npy`) with 1,600 projections. |
 
 ## Repository Structure
 
