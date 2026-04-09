@@ -16,13 +16,16 @@ The pipeline follows the classical FBP workflow:
 ## Repository Structure
 
 ```
-├── parallel_beam_tomography.ipynb        # Main notebook
+├── main.py                               # Core functions (forward projection, filtering, backprojection)
+├── parallel_beam_tomography.ipynb        # Interactive notebook
 ├── data/
-│   ├── Head_CT_scan.jpg                  # Known head phantom 
-│   ├── unknown_CT_scan.jpg               # Ground truth for the 
-│   ├── unknown_sinogram_1600.npy         # Sinogram data for 
+│   ├── Head_CT_scan.jpg                  # Known head phantom sample image
+│   ├── unknown_CT_scan.jpg               # Ground truth for the unknown sample
+│   ├── unknown_sinogram_1600.npy         # Sinogram data for the unknown sample
 │   ├── sino_backup.npy                   # Backup sinogram data
-│   └── filtered_sino_backup.npy          # Backup filtered 
+│   └── filtered_sino_backup.npy          # Backup filtered sinogram data
+├── LICENSE                               # MIT License
+├── .gitignore
 └── Readme.md
 ```
 
@@ -41,7 +44,7 @@ pip install numpy scipy matplotlib
 
 ## Usage
 
-Open either Jupyter notebook and run all cells sequentially:
+Open the Jupyter notebook and run all cells sequentially:
 
 ```bash
 jupyter notebook parallel_beam_tomography.ipynb
